@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="340dp"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="16dp"
+    app:cardBackgroundColor="@android:color/transparent"
+    app:cardElevation="0dp">
+
+    <!-- Neon Card Background -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_neon_card"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/tv_dialog_header"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NEW OBJECTIVE"
+            android:textColor="#00E5FF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:letterSpacing="0.1"/>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#4A0072"
+            android:layout_marginVertical="12dp"/>
+
+        <!-- Task Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MISSION PARAMETERS"
+            android:textColor="#B0BEC5"
+            android:textSize="10sp"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/et_quest_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_input_dark"
+            android:hint="Enter directive..."
+            android:textColor="#FFFFFF"
+            android:textColorHint="#607D8B"
+            android:textSize="14sp"
+            android:minHeight="48dp"
+            android:padding="12dp"/>
+
+        <!-- Icons Row -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SYNC TIME"
+            android:textColor="#B0BEC5"
+            android:textSize="10sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- THIS IS THE FIX: ImageButton -->
+            <ImageButton
+                android:id="@+id/btn_pick_date"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_input_dark"
+                android:src="@android:drawable/ic_menu_my_calendar"
+                app:tint="#D500F9"
+                android:padding="10dp"
+                android:scaleType="fitCenter"
+                android:layout_marginEnd="8dp"/>
+
+            <!-- THIS IS THE FIX: ImageButton -->
+            <ImageButton
+                android:id="@+id/btn_pick_time"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_input_dark"
+                android:src="@android:drawable/ic_menu_recent_history"
+                app:tint="#D500F9"
+                android:padding="10dp"
+                android:scaleType="fitCenter"
+                android:layout_marginEnd="12dp"/>
+
+            <!-- Result Text -->
+            <TextView
+                android:id="@+id/tv_selected_time"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No Sync Set"
+                android:textColor="#00E5FF"
+                android:textSize="12sp"
+                android:gravity="center_vertical"/>
+        </LinearLayout>
+
+        <!-- Difficulty -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="THREAT LEVEL"
+            android:textColor="#B0BEC5"
+            android:textSize="10sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp"/>
+
+        <RadioGroup
+            android:id="@+id/radio_group_difficulty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <RadioButton
+                android:id="@+id/rb_easy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LOW"
+                android:textColor="#00E676"
+                android:buttonTint="#00E676"
+                android:layout_weight="1"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/rb_medium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MED"
+                android:textColor="#00E5FF"
+                android:buttonTint="#00E5FF"
+                android:layout_weight="1"/>
+
+            <RadioButton
+                android:id="@+id/rb_hard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="HIGH"
+                android:textColor="#FF1744"
+                android:buttonTint="#FF1744"
+                android:layout_weight="1"/>
+        </RadioGroup>
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/btn_save_quest"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#4A0072"
+            android:text="INITIATE MISSION"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:letterSpacing="0.1"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

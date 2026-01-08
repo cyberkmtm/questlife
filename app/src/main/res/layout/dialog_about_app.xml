@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="320dp"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="16dp"
+    app:cardBackgroundColor="@android:color/transparent"
+    app:cardElevation="0dp">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_neon_card"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MISSION BRIEFING"
+                android:textColor="#00E5FF"
+                android:fontFamily="@font/orbitron"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_gravity="center_horizontal"
+                android:letterSpacing="0.1"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#4A0072"
+                android:layout_marginVertical="16dp"/>
+
+            <!-- Section 1: What is it? -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="/// SYSTEM IDENTITY"
+                android:textColor="#D500F9"
+                android:fontFamily="@font/orbitron"
+                android:textSize="12sp"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="QuestLife is a tactical gamification interface designed to convert mundane human tasks into RPG directives."
+                android:textColor="#B0BEC5"
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Section 2: What does it do? -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="/// CORE PROTOCOLS"
+                android:textColor="#00E676"
+                android:fontFamily="@font/orbitron"
+                android:textSize="12sp"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Earn XP to Level Up and unlock new ranks.\n• Maintain HP by completing tasks on time.\n• Ignoring directives causes System Damage (HP Loss)."
+                android:textColor="#B0BEC5"
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Section 3: How it helps -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="/// OBJECTIVE"
+                android:textColor="#FF1744"
+                android:fontFamily="@font/orbitron"
+                android:textSize="12sp"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Enhance user productivity through psychological reward loops and consequence mechanics. Survive the simulation."
+                android:textColor="#B0BEC5"
+                android:textSize="14sp"/>
+
+            <Button
+                android:id="@+id/btn_close_about"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="#4A0072"
+                android:text="ACKNOWLEDGE"
+                android:textColor="#FFFFFF"
+                android:fontFamily="@font/orbitron"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.cardview.widget.CardView>
